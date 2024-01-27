@@ -17,7 +17,9 @@ Il est conseillé de remplir le champ adresse mail. Il est possible d'ajouter pl
 Le champ "Activité principale" et la case à cocher "Ayant-droit" est utilisé à des fins statistiques.
  
 # Ajout d’une cotisation annuelle
-Une fois qu'un pilote a remis son chèque de cotisation, il faut saisir la cotisation du pilote. Il est possible de sélectionner les années N, N-1 et N+1. Les montants par défaut de cotisation et de subvention annuelles d'entrainement sont recopiées depuis les valeurs du [Fichier de configuration globale](Configuration#fichier-de-configuration-globale).
+Une fois qu'un pilote a remis son chèque de cotisation, il faut saisir la cotisation du pilote. L'ajout se fait via le bouton <img src='https://github.com/cvermot/AeroDMS/blob/main/ressources/ticket.svg' height='20' title="Ajouter une cotisation">.
+
+Il est possible de sélectionner les années N, N-1 et N+1. Les montants par défaut de cotisation et de subvention annuelles d'entrainement sont recopiées depuis les valeurs du [Fichier de configuration globale](Configuration#fichier-de-configuration-globale).
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/cvermot/AeroDMS/images/DialogueAjoutCotisationPilote.png" width="30%" title="Fenêtre de dialogue d'ajout de cotisation">
@@ -27,6 +29,7 @@ Fenêtre de dialogue d'ajout d'une cotisation (AeroDMS v2.0)
 </div>
  
 # Ajout d’une sortie
+Lorsqu'une sortie est réalisée, il faut tout d'abord la déclarer dans le logiciel. Cela se fait via le bouton <img src='https://github.com/cvermot/AeroDMS/blob/main/ressources/transit-connection-variant.svg' height='20' title="Ajouter une cotisation">. Une sortie est définie par un nom de sortie et une date (pour les sorties sur plusieurs jours, utiliser la date du premier jour).
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/cvermot/AeroDMS/images/DialogueAjoutSortie.png" width="20%" title="Fenêtre de dialogue d'ajout de sortie">
@@ -34,6 +37,8 @@ Fenêtre de dialogue d'ajout d'une cotisation (AeroDMS v2.0)
 <div align="center">
 Fenêtre de dialogue d'ajout d'une sortie (AeroDMS v2.0)
 </div>
+
+Cela permet ensuite de saisir les vols associés à cette sortie.
  
 # Ajout d’une facture
 Les factures concernent les vols, les dépenses liées aux sorties, les dépenses liées au fonctionnement. Le traitement d’une facture commence toujours par l’ouverture de celle-ci dans le logiciel, via le bouton<img src='https://github.com/cvermot/AeroDMS/blob/main/ressources/airplane-plus.svg' height='20' title="Ajouter une facture">. Cela provoque le passage dans l’onglet "Ajout dépense" sous-onglet "Heures de vol".
