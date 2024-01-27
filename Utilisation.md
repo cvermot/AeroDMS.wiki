@@ -77,3 +77,6 @@ AeroDMS v2.0 : onglet ajout de vol, facture de vol non chargée
  
 # Ajout d’une recette
 Les recettes concernent les balades et les sorties. Il faut se positionner dans l’onglet "Ajout recette", puis saisir les informations sur le chèque, et sélectionner le ou les vols de sortie ou balade concernés par la recette. Pour assurer la traçabilité, il est conseillé de saisir le nom de l’émetteur du chèque, la banque et le numéro de chèque.
+
+# Menu outils
+Ce menu donne accès à certaines options disposant d'un bouton, mais également à des fonctions d'usage plus épisodique. L'une d'elle est le convertisseur d'heures de vol en heures décimales. En effet, certains aéroclubs émettent leurs factures en exprimant les temps de vol en heures décimales plutôt que heures et minutes (par exemple 1,54h au lieu de 1h34). La fonction de conversion accessible via le menu Outils permet de remplir le champ "Durée du vol" de l'onglet d'ajout de vol en renseignant des heures décimales.
