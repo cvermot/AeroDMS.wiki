@@ -14,7 +14,7 @@ Les champs obligatoires sont :
 
 Il est conseillé de remplir le champ adresse mail. Il est possible d'ajouter plusieurs mails pour un pilote en les séparant par un point virgule.
 
-Le champ "Type d’aéronef préféré" et la case à cocher "Ayant-droit" est utilisé à des fins statistiques.
+Le champ "Activité principale" et la case à cocher "Ayant-droit" est utilisé à des fins statistiques.
  
 # Ajout d’une cotisation annuelle
 Une fois qu'un pilote a remis son chèque de cotisation, il faut saisir la cotisation du pilote. Il est possible de sélectionner les années N, N-1 et N+1. Les montants par défaut de cotisation et de subvention annuelles d'entrainement sont recopiées depuis les valeurs du [Fichier de configuration globale](Configuration#fichier-de-configuration-globale).
