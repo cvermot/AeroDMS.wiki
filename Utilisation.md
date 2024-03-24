@@ -59,6 +59,20 @@ Une fois le vol saisi, le montant de la subvention et la subvention restante son
  
 :information_source: Le champ type d’aéronef est renseigné automatiquement à partir du "Type d’aéronef par défaut" du pilote sélectionné. Cette donnée n’est utilisée qu’à des fins statistiques, une erreur sur ce champ est donc sans conséquences sur les demandes de remboursement.
 
+#### Extraction automatique des vols d'une facture
+Lors de l'ouverture d'une facture, le logiciel essaie d'extraire les informations de date, durée et couts des vols présents dans la facture.
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/cvermot/AeroDMS/images/AeroDmsFactureOuverteExtrait.png" width="65%" title="Vue d'ajout de vol avec données extraites de la facture">
+</p>
+<div align="center">
+AeroDMS v3.4 : onglet ajout de vol, facture de vol chargée avec récupération de données issues de la facture
+</div>
+L'ensemble des vols détectés sont affichés dans le tableau en bas à droite de la fenêtre. Un clic sur l'une des lignes du tableau permet de "charger" le vol dans la partie supérieure de la fenêtre, afin de modifier/compléter les informations détectées. Tout vol ainsi modifié devra être validé individuellement via le bouton "Valider le vol". Une fois le vol ajouté, il est supprimé de la liste des données extraites. Lors de la sélection d'un vol, la page sur lequel figure le vol dans la facture (dans le cas des factures mutlti-page) est automatiquement affichée.
+
+Un appui sur la touche Echap permet de désélectionner le vol précédemment sélectionné.
+
+Il est possible d'enregistrer tous les vols automatiquement chargés via l'appui sur le bouton "Valider les vols". Seuls les vols d'entrainement peuvent être enregistrés en masse. Si la facture comporte un mélange des plusieurs types de vols, il faut enregistrer les vols d'un type autre qu'Entrainement en cliquant dessus pour chaque vol au préalable.
+
 ### Modification d’un vol
 Il est possible de modifier un vol saisi, en faisant clic droit sur le vol dans la liste des vols puis "Éditer le vol". Les champs modifiables dépendent de si la facture est déjà soumise au CSE. Pour un vol soumis au CSE, les montants et durée de vol ne sont plus modifiables.
 
