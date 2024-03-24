@@ -26,3 +26,8 @@ Ce fichier AeroDMS.ini est créé automatiquement au premier lancement du logici
 * [Système] `parametresSysteme/delaisDeGardeDbEnMs` Délais entre 2 insertions en BDD, en millisecondes : ce délais permet de régler des soucis de double génération PDF liés au fait que le fichier SQLite est stocké sur un lecteur réseau. L’expérience montre qu’un délais de 50 ms est suffisant. En cas de nouvelle occurrence de double génération, on peut augmenter un peu cette valeur.
 
 L’édition se fait manuellement (pas d’interface prévue dans le logiciel pour éditer ce fichier).
+
+# Vérification de mise à jour
+Depuis la version 3.3, AeroDms est capable de vérifier l'existence d'une mise à jour. Pour cela, AeroDms attend un répertoire "update" situé au même niveau que la base de données. Au lancement, si le répertoire existe, AeroDms calcul sa propre somme de contrôle ainsi que celle de l'éventuel fichier AeroDms.exe présent dans le répertoire update. Si les 2 checksum ne sont pas identiques, AeroDms signale la présence d'une mise à jour.
+
+Depuis la version 3.4, AéroDms vérifie également le numéro de version de la base de données utilisée. Si la version de la base de données utilisée ne correspond pas à celle attendue par AeroDms, alors AeroDms passera en mode "lecture seule" et toutes les fonctions impliquant une modification dans la base de données seront désactivées.
