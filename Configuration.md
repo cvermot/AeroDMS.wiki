@@ -11,6 +11,7 @@ Ce fichier de configuration permet de spécifier où se trouvent les éléments 
 * `dossiers/facturesATraiter` Répertoire par défaut où sont stockées les factures à traiter,
 * `nom/nomTresorier` Nom de l’utilisateur (qui sera utilisé en tant que nom de trésorier sur les demandes de subventions),
 * `mailing/texteChequesDisponibles` Message du corps du mail pour le mailing pour indiquer aux pilotes que leur chèque est disponible.
+* `mailing/texteSubventionRestante` Message du corps du mail pour le mailing destiné aux pilotes n'ayant pas épuisé la totalité de leur subvention
 
 Ce fichier est créé automatiquement au premier lancement du logiciel et se trouve dans le répertoire d’installation de l’application (./AeroDMS/AeroDMS.ini). L’édition se fait manuellement (pas d’interface prévue dans le logiciel pour éditer ce fichier).
 
