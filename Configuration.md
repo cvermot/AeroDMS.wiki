@@ -2,6 +2,8 @@ L’outil est configuré via 2 fichiers de configuration
 * Un fichier de configuration utilisateur
 * Un fichier de configuration globale
 
+Il est possible d'éditer l'ensemble des paramètres de ces fichiers via le menu Outils -> Paramètres du logiciel.
+
 # Fichier de configuration utilisateur
 
 Ce fichier de configuration permet de spécifier où se trouvent les éléments communs de l’application :
@@ -13,7 +15,7 @@ Ce fichier de configuration permet de spécifier où se trouvent les éléments 
 * `mailing/texteChequesDisponibles` Message du corps du mail pour le mailing pour indiquer aux pilotes que leur chèque est disponible.
 * `mailing/texteSubventionRestante` Message du corps du mail pour le mailing destiné aux pilotes n'ayant pas épuisé la totalité de leur subvention
 
-Ce fichier est créé automatiquement au premier lancement du logiciel et se trouve dans le répertoire d’installation de l’application (./AeroDMS/AeroDMS.ini). L’édition se fait manuellement (pas d’interface prévue dans le logiciel pour éditer ce fichier).
+Ce fichier est créé automatiquement au premier lancement du logiciel et se trouve dans le répertoire d’installation de l’application (./AeroDMS/AeroDMS.ini).
 
 :warning: Pour les chemins, sous Windows, le séparateur est slash ("/") et non backslash ("\").
 
@@ -25,8 +27,6 @@ Ce fichier AeroDMS.ini est créé automatiquement au premier lancement du logici
 * [Métier] `parametresMetier/proportionRemboursementEntrainement` et `parametresMetier/plafondHoraireRemboursementEntrainement` Proportion et plafond du coût horaire de la subvention d’entrainement,
 * [Métier] `parametresMetier/proportionRemboursementBalade` Proportion de subventionnement des balades,
 * [Système] `parametresSysteme/delaisDeGardeDbEnMs` Délais entre 2 insertions en BDD, en millisecondes : ce délais permet de régler des soucis de double génération PDF liés au fait que le fichier SQLite est stocké sur un lecteur réseau. L’expérience montre qu’un délais de 50 ms est suffisant. En cas de nouvelle occurrence de double génération, on peut augmenter un peu cette valeur.
-
-L’édition se fait manuellement (pas d’interface prévue dans le logiciel pour éditer ce fichier).
 
 # Vérification de mise à jour
 Depuis la version 3.3, AeroDms est capable de vérifier l'existence d'une mise à jour. Pour cela, AeroDms attend un répertoire "update" situé au même niveau que la base de données. Au lancement, si le répertoire existe, AeroDms calcul sa propre somme de contrôle ainsi que celle de l'éventuel fichier AeroDms.exe présent dans le répertoire update. Si les 2 checksum ne sont pas identiques, AeroDms signale la présence d'une mise à jour.
